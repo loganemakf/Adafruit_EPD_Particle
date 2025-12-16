@@ -99,7 +99,7 @@ Adafruit_EPD::Adafruit_EPD(int width, int height, int16_t spi_mosi,
 Adafruit_EPD::Adafruit_EPD(int width, int height, int16_t DC, int16_t RST,
                            int16_t CS, int16_t SRCS, int16_t BUSY,
                            SPIClass* spi)
-    : Adafruit_GFX(width, height), sram(SRCS) {
+    : Adafruit_GFX(width, height), sram(SRCS, spi) {
   _cs_pin = CS;
   _reset_pin = RST;
   _dc_pin = DC;
