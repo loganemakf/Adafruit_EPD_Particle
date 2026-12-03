@@ -7,9 +7,9 @@
 class ThinkInk_290_Tricolor_Z94 : public Adafruit_SSD1680 {
  public:
   ThinkInk_290_Tricolor_Z94(int8_t SID, int8_t SCLK, int8_t DC, int8_t RST,
-                            int8_t CS, int8_t SRCS, int8_t MISO,
+                            int8_t CS, int8_t SRCS, int8_t _MISO,
                             int8_t BUSY = -1)
-      : Adafruit_SSD1680(296, 128, SID, SCLK, DC, RST, CS, SRCS, MISO, BUSY){};
+      : Adafruit_SSD1680(296, 128, SID, SCLK, DC, RST, CS, SRCS, _MISO, BUSY){};
 
   ThinkInk_290_Tricolor_Z94(int8_t DC, int8_t RST, int8_t CS, int8_t SRCS,
                             int8_t BUSY = -1, SPIClass* spi = &SPI)

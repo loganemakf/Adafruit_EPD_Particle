@@ -118,8 +118,8 @@ class ThinkInk_213_Grayscale4_MFGN : public Adafruit_SSD1680 {
  public:
   ThinkInk_213_Grayscale4_MFGN(int16_t SID, int16_t SCLK, int16_t DC,
                                int16_t RST, int16_t CS, int16_t SRCS,
-                               int16_t MISO, int16_t BUSY = -1)
-      : Adafruit_SSD1680(250, 122, SID, SCLK, DC, RST, CS, SRCS, MISO, BUSY){};
+                               int16_t _MISO, int16_t BUSY = -1)
+      : Adafruit_SSD1680(250, 122, SID, SCLK, DC, RST, CS, SRCS, _MISO, BUSY){};
 
   ThinkInk_213_Grayscale4_MFGN(int16_t DC, int16_t RST, int16_t CS,
                                int16_t SRCS, int16_t BUSY = -1,

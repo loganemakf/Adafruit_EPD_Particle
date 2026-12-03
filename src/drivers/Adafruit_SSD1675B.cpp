@@ -36,15 +36,15 @@ const unsigned char LUT_DATA[] = {
     @param RST the reset pin to use
     @param CS the chip select pin to use
     @param SRCS the SRAM chip select pin to use
-    @param MISO the MISO pin to use
+    @param _MISO the MISO pin to use
     @param BUSY the busy pin to use
 */
 /**************************************************************************/
 Adafruit_SSD1675B::Adafruit_SSD1675B(int width, int height, int16_t SID,
                                      int16_t SCLK, int16_t DC, int16_t RST,
-                                     int16_t CS, int16_t SRCS, int16_t MISO,
+                                     int16_t CS, int16_t SRCS, int16_t _MISO,
                                      int16_t BUSY)
-    : Adafruit_EPD(width, height, SID, SCLK, DC, RST, CS, SRCS, MISO, BUSY) {
+    : Adafruit_EPD(width, height, SID, SCLK, DC, RST, CS, SRCS, _MISO, BUSY) {
   if ((height % 8) != 0) {
     height += 8 - (height % 8);
   }

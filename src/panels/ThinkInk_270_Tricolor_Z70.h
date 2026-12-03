@@ -7,9 +7,9 @@
 class ThinkInk_270_Tricolor_Z70 : public Adafruit_EK79686 {
  public:
   ThinkInk_270_Tricolor_Z70(int16_t SID, int16_t SCLK, int16_t DC, int16_t RST,
-                            int16_t CS, int16_t SRCS, int16_t MISO,
+                            int16_t CS, int16_t SRCS, int16_t _MISO,
                             int16_t BUSY = -1)
-      : Adafruit_EK79686(264, 176, SID, SCLK, DC, RST, CS, SRCS, MISO, BUSY){};
+      : Adafruit_EK79686(264, 176, SID, SCLK, DC, RST, CS, SRCS, _MISO, BUSY){};
 
   ThinkInk_270_Tricolor_Z70(int16_t DC, int16_t RST, int16_t CS, int16_t SRCS,
                             int16_t BUSY = -1, SPIClass* spi = &SPI)

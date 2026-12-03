@@ -34,15 +34,15 @@ const uint8_t il0373_default_init_code[] {
     @param RST the reset pin to use
     @param CS the chip select pin to use
     @param SRCS the SRAM chip select pin to use
-    @param MISO the MISO pin to use
+    @param _MISO the MISO pin to use
     @param BUSY the busy pin to use
 */
 /**************************************************************************/
 Adafruit_IL0373::Adafruit_IL0373(int width, int height, int16_t SID,
                                  int16_t SCLK, int16_t DC, int16_t RST,
-                                 int16_t CS, int16_t SRCS, int16_t MISO,
+                                 int16_t CS, int16_t SRCS, int16_t _MISO,
                                  int16_t BUSY)
-    : Adafruit_EPD(width, height, SID, SCLK, DC, RST, CS, SRCS, MISO, BUSY) {
+    : Adafruit_EPD(width, height, SID, SCLK, DC, RST, CS, SRCS, _MISO, BUSY) {
   buffer1_size = ((uint32_t)width * (uint32_t)height) / 8;
   buffer2_size = buffer1_size;
 

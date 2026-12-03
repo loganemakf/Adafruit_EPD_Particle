@@ -23,7 +23,7 @@
 class Adafruit_UC8253 : public Adafruit_EPD {
  public:
   Adafruit_UC8253(int width, int height, int16_t SID, int16_t SCLK, int16_t DC,
-                  int16_t RST, int16_t CS, int16_t SRCS, int16_t MISO,
+                  int16_t RST, int16_t CS, int16_t SRCS, int16_t _MISO,
                   int16_t BUSY = -1);
   Adafruit_UC8253(int width, int height, int16_t DC, int16_t RST, int16_t CS,
                   int16_t SRCS, int16_t BUSY = -1, SPIClass* spi = &SPI);

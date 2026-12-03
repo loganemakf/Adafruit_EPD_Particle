@@ -42,7 +42,7 @@ class Adafruit_IL0373 : public Adafruit_EPD {
  private:
  public:
   Adafruit_IL0373(int width, int height, int16_t SID, int16_t SCLK, int16_t DC,
-                  int16_t RST, int16_t CS, int16_t SRCS, int16_t MISO,
+                  int16_t RST, int16_t CS, int16_t SRCS, int16_t _MISO,
                   int16_t BUSY = -1);
   Adafruit_IL0373(int width, int height, int16_t DC, int16_t RST, int16_t CS,
                   int16_t SRCS, int16_t BUSY = -1, SPIClass* spi = &SPI);

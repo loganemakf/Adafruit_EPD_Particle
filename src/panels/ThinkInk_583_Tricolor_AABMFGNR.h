@@ -35,8 +35,8 @@ class ThinkInk_583_Tricolor_AABMFGNR : public Adafruit_UC8179 {
  public:
   ThinkInk_583_Tricolor_AABMFGNR(int16_t SID, int16_t SCLK, int16_t DC,
                                  int16_t RST, int16_t CS, int16_t SRCS,
-                                 int16_t MISO, int16_t BUSY = -1)
-      : Adafruit_UC8179(648, 480, SID, SCLK, DC, RST, CS, SRCS, MISO, BUSY){};
+                                 int16_t _MISO, int16_t BUSY = -1)
+      : Adafruit_UC8179(648, 480, SID, SCLK, DC, RST, CS, SRCS, _MISO, BUSY){};
 
   ThinkInk_583_Tricolor_AABMFGNR(int16_t DC, int16_t RST, int16_t CS,
                                  int16_t SRCS, int16_t BUSY = -1,

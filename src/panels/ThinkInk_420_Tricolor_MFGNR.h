@@ -96,8 +96,8 @@ class ThinkInk_420_Tricolor_MFGNR : public Adafruit_SSD1683 {
  public:
   ThinkInk_420_Tricolor_MFGNR(int16_t SID, int16_t SCLK, int16_t DC,
                               int16_t RST, int16_t CS, int16_t SRCS,
-                              int16_t MISO, int16_t BUSY = -1)
-      : Adafruit_SSD1683(300, 400, SID, SCLK, DC, RST, CS, SRCS, MISO, BUSY){};
+                              int16_t _MISO, int16_t BUSY = -1)
+      : Adafruit_SSD1683(300, 400, SID, SCLK, DC, RST, CS, SRCS, _MISO, BUSY){};
 
   ThinkInk_420_Tricolor_MFGNR(int16_t DC, int16_t RST, int16_t CS, int16_t SRCS,
                               int16_t BUSY = -1, SPIClass* spi = &SPI)
